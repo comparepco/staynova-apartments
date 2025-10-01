@@ -1,0 +1,59 @@
+[debug] [2025-10-01T01:38:59.979Z] ----------------------------------------------------------------------
+[debug] [2025-10-01T01:38:59.981Z] Command:       /opt/homebrew/Cellar/node/24.6.0/bin/node /opt/homebrew/bin/firebase auth:import users.json --project staynovaapartments
+[debug] [2025-10-01T01:38:59.981Z] CLI Version:   14.8.0
+[debug] [2025-10-01T01:38:59.981Z] Platform:      darwin
+[debug] [2025-10-01T01:38:59.981Z] Node Version:  v24.6.0
+[debug] [2025-10-01T01:38:59.982Z] Time:          Wed Oct 01 2025 02:38:59 GMT+0100 (British Summer Time)
+[debug] [2025-10-01T01:38:59.982Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-01T01:39:00.075Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-01T01:39:00.075Z] > authorizing via signed-in user (bookstaynovaapartments@gmail.com)
+[debug] [2025-10-01T01:39:00.075Z] [iam] checking project staynovaapartments for permissions ["firebase.projects.get","firebaseauth.users.create","firebaseauth.users.update"]
+[debug] [2025-10-01T01:39:00.076Z] Checked if tokens are valid: true, expires at: 1759286285981
+[debug] [2025-10-01T01:39:00.076Z] Checked if tokens are valid: true, expires at: 1759286285981
+[debug] [2025-10-01T01:39:00.076Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/staynovaapartments:testIamPermissions [none]
+[debug] [2025-10-01T01:39:00.076Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/staynovaapartments:testIamPermissions x-goog-quota-user=projects/staynovaapartments
+[debug] [2025-10-01T01:39:00.077Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/staynovaapartments:testIamPermissions {"permissions":["firebase.projects.get","firebaseauth.users.create","firebaseauth.users.update"]}
+[debug] [2025-10-01T01:39:00.823Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/staynovaapartments:testIamPermissions 200
+[debug] [2025-10-01T01:39:00.823Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/staynovaapartments:testIamPermissions {"permissions":["firebase.projects.get","firebaseauth.users.create","firebaseauth.users.update"]}
+[warn] ⚠  No hash algorithm specified. Password users cannot be imported. 
+[info] Processing users.json (12 bytes)
+[debug] [2025-10-01T01:39:00.832Z] Error: Parser has expected a value
+    at Parser._processBuffer (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/Parser.js:112:31)
+    at Parser._flush (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/utils/Utf8Stream.js:49:10)
+    at Parser._flush (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/Parser.js:83:11)
+    at Parser.final [as _final] (node:internal/streams/transform:128:10)
+    at prefinish (node:internal/streams/writable:914:14)
+    at finishMaybe (node:internal/streams/writable:928:5)
+    at Writable.end (node:internal/streams/writable:843:5)
+    at Chain._final (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-chain/index.js:160:18)
+    at prefinish (node:internal/streams/writable:914:14)
+    at finishMaybe (node:internal/streams/writable:928:5)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-10-01T01:39:00.832Z] Error: Parser has expected a value
+    at Parser._processBuffer (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/Parser.js:112:31)
+    at Parser._flush (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/utils/Utf8Stream.js:49:10)
+    at Parser._flush (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/Parser.js:83:11)
+    at Parser.final [as _final] (node:internal/streams/transform:128:10)
+    at prefinish (node:internal/streams/writable:914:14)
+    at finishMaybe (node:internal/streams/writable:928:5)
+    at Writable.end (node:internal/streams/writable:843:5)
+    at Chain._final (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-chain/index.js:160:18)
+    at prefinish (node:internal/streams/writable:914:14)
+    at finishMaybe (node:internal/streams/writable:928:5)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-10-01T01:39:00.975Z] Error: Parser has expected a value
+    at Parser._processBuffer (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/Parser.js:112:31)
+    at Parser._flush (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/utils/Utf8Stream.js:49:10)
+    at Parser._flush (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-json/Parser.js:83:11)
+    at Parser.final [as _final] (node:internal/streams/transform:128:10)
+    at prefinish (node:internal/streams/writable:914:14)
+    at finishMaybe (node:internal/streams/writable:928:5)
+    at Writable.end (node:internal/streams/writable:843:5)
+    at Chain._final (/opt/homebrew/lib/node_modules/firebase-tools/node_modules/stream-chain/index.js:160:18)
+    at prefinish (node:internal/streams/writable:914:14)
+    at finishMaybe (node:internal/streams/writable:928:5)
+[error] 
+[error] Error: An unexpected error has occurred.

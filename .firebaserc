@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "comparepco",
+    "n": "comparepco",
+    "bookstaynova": "staynovaapartments"
+  },
+  "targets": {},
+  "etags": {}
+}
